@@ -1,4 +1,4 @@
-![Banner](github-banner.png)
+![Banner](GITHUBBANNER.png)
 
 Hi, I’m Ayush 👋
 
