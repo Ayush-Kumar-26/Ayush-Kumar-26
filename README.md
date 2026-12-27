@@ -1,4 +1,4 @@
-![Banner](GITHUBBANNER.png)
+![Ayush Kumar, e-commerce and marketplace analytics](GITHUBBANNER.png)
 
 Hi, I’m Ayush 👋
 
