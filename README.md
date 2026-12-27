@@ -1,30 +1,22 @@
 ![Banner](github-banner.png)
 
-# Hi, I'm Ayush 👋
+Hi, I’m Ayush 👋
 
-🎓 BBA in Artificial Intelligence Graduate from Amity University  
-📊 Learning Power BI, SQL, Excel & Python  
-🛒 Former Founder of CUSTOVANT & VEKHLO  
-📈 Building data-driven e-commerce projects  
+MSc Business Analytics student at the University of Birmingham, focused on e-commerce and marketplace analytics.
 
-## Projects
-- Amazon Sales Dashboard (Power BI)
-- AI Chatbot Research in E-commerce
-- E-commerce Analytics Projects
+I founded an online retail brand (CUSTOVANT / VEKHLO) and grew its Amazon sales from 2 to 35 units a month using keyword research, pricing tests and Power BI reporting.
 
-## Connect With Me
-LinkedIn: https://linkedin.com/in/ayush-kumar-5281342a9
-<!--
-**Ayush-Kumar-26/Ayush-Kumar-26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m looking for graduate e-commerce, marketplace or digital analytics roles from autumn 2027.
 
-Here are some ideas to get you started:
+Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Amazon Sales Analytics (Power BI, MySQL) Dashboard built on my own store’s Amazon orders (January to August 2026): ₹65,497 in sales and 103 units, with mousepads making up about 77% of revenue.
+
+AI Chatbots in E-commerce (Excel) Survey of 30 people for my undergraduate dissertation. Chatbots scored 3.8 out of 5 for functional efficiency and 3.1 for emotional intelligence.
+
+Skills
+Analytics: Power BI (Power Query, DAX), Excel (Pivot Tables, VLOOKUP), SQL (MySQL, developing)
+E-commerce: Amazon Seller Central, listing SEO, keyword research, pricing analysis, Facebook Ads
+Connect
+
+[LinkedIn](https://linkedin.com/in/ayush-kumar-5281342a9)
