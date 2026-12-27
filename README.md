@@ -10,12 +10,12 @@ I’m looking for graduate e-commerce, marketplace or digital analytics roles fr
 
 Projects
 
-Amazon Sales Analytics (Power BI, MySQL) Dashboard built on my own store’s Amazon orders (January to August 2026): ₹65,497 in sales and 103 units, with mousepads making up about 77% of revenue.
+Amazon Sales Analytics (Power BI) Dashboard built on my own store’s Amazon orders (January to August 2026): ₹65,497 in sales and 103 units, with mousepads making up about 77% of revenue.
 
 AI Chatbots in E-commerce (Excel) Survey of 30 people for my undergraduate dissertation. Chatbots scored 3.8 out of 5 for functional efficiency and 3.1 for emotional intelligence.
 
 Skills
-Analytics: Power BI (Power Query, DAX), Excel (Pivot Tables, VLOOKUP), SQL (MySQL, developing)
+Analytics: Power BI, Excel (Pivot Tables, VLOOKUP), Minitab
 E-commerce: Amazon Seller Central, listing SEO, keyword research, pricing analysis, Facebook Ads
 Connect
 
